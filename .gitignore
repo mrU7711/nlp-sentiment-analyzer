@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts
+models/
+*.pt
+*.bin
+*.h5
+*.pkl
+*.joblib
+
+# Data (keep only sample)
+data/*.json
+data/*.tsv
+!data/sample_reviews.csv
+
+# Logs and outputs
+logs/
+outputs/
+results/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# HuggingFace cache
+.cache/
